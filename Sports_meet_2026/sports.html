@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events - Campus Sports Meet 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Campus Sports Meet 2026</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="events.html">Sports Events</a></li>
+      <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section>
+  <h2>Sports Event Details</h2>
+  <table>
+    <tr>
+      <th>ID</th>
+      <th>Event</th>
+      <th>Category</th>
+      <th>Date</th>
+      <th>Venue</th>
+      <th>Max Participants</th>
+      <th>Fee</th>
+      <th>Status</th>
+    </tr>
+    <tr>
+      <td>S101</td>
+      <td>Football</td>
+      <td>Outdoor</td>
+      <td>15-03-2026</td>
+      <td>Main Ground</td>
+      <td>11 per team</td>
+      <td>₹200</td>
+      <td>Open</td>
+    </tr>
+    <tr>
+      <td>S102</td>
+      <td>Basketball</td>
+      <td>Indoor</td>
+      <td>16-03-2026</td>
+      <td>Sports Hall</td>
+      <td>5 per team</td>
+      <td>₹150</td>
+      <td>Open</td>
+    </tr>
+    <tr>
+      <td>S103</td>
+      <td>Athletics</td>
+      <td>Track</td>
+      <td>17-03-2026</td>
+      <td>Stadium</td>
+      <td>100</td>
+      <td>₹100</td>
+      <td>Closed</td>
+    </tr>
+    <tr>
+      <td>S104</td>
+      <td>Badminton</td>
+      <td>Indoor</td>
+      <td>18-03-2026</td>
+      <td>Indoor Court</td>
+      <td>2 per team</td>
+      <td>₹100</td>
+      <td>Open</td>
+    </tr>
+    <tr>
+      <td>S105</td>
+      <td>Cricket</td>
+      <td>Outdoor</td>
+      <td>19-03-2026</td>
+      <td>Main Ground</td>
+      <td>11 per team</td>
+      <td>₹250</td>
+      <td>Open</td>
+    </tr>
+  </table>
+</section>
+
+
+<!-- Horizontal Banner Images -->
+<section>
+  <h2>Event Banners</h2>
+  <div class="banner-container">
+    <div class="banner">
+      <h3>Football</h3>
+      <img src="C:\Users\year2\Desktop\Sports_meet_2026\images\football_banner.JPG" alt="Football Banner">
+    </div>
+    <div class="banner">
+      <h3>Basketball</h3>
+      <img src="C:\Users\year2\Desktop\Sports_meet_2026\images\basketball_banner.JPG" alt="Basketball Banner">
+    </div>
+    <div class="banner">
+      <h3>Athletics</h3>
+      <img src="C:\Users\year2\Desktop\Sports_meet_2026\images\athletics_banner.JPG" alt="Athletics Banner">
+    </div>
+    <div class="banner">
+      <h3>Badminton</h3>
+      <img src="C:\Users\year2\Desktop\Sports_meet_2026\images\Badminton_banner.JPG" alt="Badminton Banner">
+    </div>
+    <div class="banner">
+      <h3>Cricket</h3>
+      <img src="C:\Users\year2\Desktop\Sports_meet_2026\images\cricket_banner.JPG" alt="Cricket Banner">
+    </div>
+  </div>
+</section>
+
+<section class="form-section">
+  <h2>Sports Event Registration</h2>
+  <form id="registrationForm">
+    <input type="text" id="studentName" placeholder="Student Name">
+    <input type="text" id="registerNumber" placeholder="Register Number">
+    <input type="email" id="email" placeholder="Email ID">
+    <input type="text" id="mobile" placeholder="Mobile Number">
+    <input type="text" id="department" placeholder="Department">
+
+    <select id="year">
+      <option value="">Select Year</option>
+      <option>1st Year</option>
+      <option>2nd Year</option>
+      <option>3rd Year</option>
+      <option>4th Year</option>
+    </select>
+
+    <select id="eventSelect">
+      <option value="">Select Event</option>
+      <option value="Football">Football</option>
+      <option value="Basketball">Basketball</option>
+      <option value="Athletics">Athletics</option>
+      <option value="Badminton">Badminton</option>
+      <option value="Cricket">Cricket</option>
+    </select>
+
+    <select id="participationType">
+      <option value="">Participation Type</option>
+      <option value="Individual">Individual</option>
+      <option value="Team">Team</option>
+    </select>
+
+    <div id="teamFields" style="display:none;">
+      <input type="text" id="teamName" placeholder="Team Name">
+      <input type="number" id="teamMembers" placeholder="Number of Team Members">
+    </div>
+
+    <button type="submit">Register</button>
+  </form>
+
+  <p id="message"></p>
+  <h3>Total Registrations: <span id="count">0</span></h3>
+  <div id="participants"></div>
+</section>
+
+<footer>
+  <p>© 2026 Campus Sports Meet</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

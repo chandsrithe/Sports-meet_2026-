@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback - Campus Sports Meet 2026</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- same header/nav as other pages -->
+<section class="form-section">
+  <h2>Feedback Form</h2>
+  <form id="feedbackForm">
+    <input type="text" id="fbName" placeholder="Student Name">
+    <input type="text" id="fbReg" placeholder="Register Number">
+
+    <select id="fbEvent">
+      <option value="">Select Event</option>
+      <option>Football</option>
+      <option>Basketball</option>
+      <option>Athletics</option>
+      <option>Badminton</option>
+      <option>Cricket</option>
+    </select>
+
+    <select id="rating">
+      <option value="">Select Rating</option>
+      <option value="1">1</option>
+      <option value="2">2</option>
+      <option value="3">3</option>
+      <option value="4">4</option>
+      <option value="5">5</option>
+    </select>
+
+    <textarea id="comments" placeholder="Enter comments"></textarea>
+    <button type="submit">Submit Feedback</button>
+  </form>
+
+  <p id="feedbackMessage"></p>
+
+  <h3>Average Rating: <span id="averageRating">0</span></h3>
+  <div id="feedbackList"></div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Campus Sports Meet</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
